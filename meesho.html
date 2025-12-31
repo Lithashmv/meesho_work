@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meesho</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="meeshoicon.png">  
+
+    <style>
+        /* FIRST---------STEP */
+
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+
+        #first {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+
+        }
+
+        #meesho {
+            margin: 25px;
+            padding-left: 10px;
+            font-size: 35px;
+
+        }
+
+        .search i {
+            position: absolute;
+            padding-top: 90px;
+            padding-left: 30px;
+            transform: translateY(-50%);
+            color: #777;
+
+        }
+
+        input {
+            margin: 25px;
+            width: 650px;
+            height: 40px;
+            border-radius: 5px;
+            padding-left: 25px;
+
+        }
+
+        #second {
+            display: flex;
+            margin: 25px;
+            gap: 30px;
+
+        }
+
+        #second hr {
+            border-radius: 5px;
+        }
+
+        .icon1 {
+            padding-left: 13px;
+
+        }
+
+        .icon2 {
+            padding-left: 5px;
+
+        }
+
+        /* ---------------------------------------------    */
+        /* SECOND--------STEP */
+
+        .third {
+            display: flex;
+            padding-left: 35px;
+            margin: 15px;
+            gap: 40px;
+
+        }
+
+        .banner-img {
+            width: 100%;
+            height: auto;
+
+        }
+
+        .heading {
+            position: absolute;
+            transform: translateY(-210%);
+            padding-left: 1100px;
+            font-size: 125%;
+            color: white;
+            margin: 5px;
+
+
+        }
+
+        #button {
+            width: 50%;
+            height: 45px;
+            border-radius: 5px;
+            font-size: 40%;
+        }
+
+        .containerbox {
+            margin: -5px;
+            background-color: #f7e6ef;
+            padding: 3px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            background-color: white;
+            padding: 12px 0;
+            border-radius: 6px;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 10px;
+
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 150px;
+            color: #333;
+
+        }
+
+        .card {
+            display: flex;
+            margin: 30px;
+            gap: 20px;
+            padding-left: 40px;
+
+        }
+
+        .card p {
+            margin: 20px;
+            padding-left: 20px;
+        }
+
+        .image2 p {
+            padding-left: 2px;
+        }
+
+        .image4 p {
+            padding-left: 30px;
+        }
+
+        .banner2-img {
+            width: 100%;
+            height: auto;
+
+        }
+
+        .button1 {
+            padding-left: 190px;
+            margin-top: -150px;
+            width: 50%;
+
+        }
+
+        .button {
+            width: 28%;
+            height: 50px;
+            font-size: large;
+            border-radius: 5px;
+            background-color: transparent;
+            border-color: lightgoldenrodyellow;
+
+        }
+
+        .card1 {
+            padding-left: 1000px;
+            margin-top: -470px;
+            gap: 10px;
+        }
+
+        .gold1 {
+            padding: 25px;
+        }
+
+
+        /* .table {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+
+        .filters {
+            width: 25%;
+            border-right: 1px solid #eee;
+
+        }
+
+        .filters h3 {
+            font-size: 14px;
+            margin-bottom: 15px;
+
+        }
+
+        .filters-box {
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+
+        }
+
+        .filters-box p {
+            margin: 0;
+            font-size: 14px;
+        } */
+        .products {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            margin: 50px;
+        }
+
+        .card2 {
+            border: 1px solid #eee;
+            padding: 10px;
+            border-radius: 6px;
+
+        }
+
+        .card2 img {
+            width: 100%;
+            height: 80%;
+            border-radius: 4px;
+
+        }
+
+        .card2 h4 {
+            font-size: 14px;
+            margin: 8px 0;
+        }
+
+        .price span {
+            text-decoration: line-through;
+            color: gray;
+            font-size: 12px;
+        }
+
+        .rating-card{
+            display: flex;
+        
+            
+        }
+        .rating1{
+            padding-left: 10px;
+            padding-top: 10px;
+        }
+
+        .rating {
+            padding: 10px;
+            font-size: 15px;
+            color: black;
+            border-radius: 20px;
+            background-color: green;
+            
+        }
+    </style>
+</head>
+
+<body>
+    <!---FISRT---STEP--------------------------------------------------------------------------------->
+    <div id="first">
+
+        <h1 id="meesho">meesho</h1>
+        <div class="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <input type="search" placeholder="Try Saree, Kurti or Search by Pruduct Code">
+
+
+        <div id="second">
+
+
+            <p>Become a Supplier</p>
+            <hr>
+            <p>Investor Relations</p>
+            <hr>
+
+            <p> <i class="fa-regular fa-user icon1"></i><br>Profile</p>
+            <p><i class="fa-solid fa-cart-shopping icon2"></i><br>Cart</p>
+        </div>
+    </div>
+    <hr>
+    <!---SECOND---STEP-------------------------------------------------------------------------------->
+
+    <div class="third">
+
+        <ul>Popular</ul>
+        <ul>Kurti,Saree & Lehanga</ul>
+        <ul>Women Western</ul>
+        <ul>Lingerie</ul>
+        <ul>Men</ul>
+        <ul>Kids & Toys</ul>
+        <ul>Home & Kitchen</ul>
+        <ul>Beauty & Health</ul>
+        <ul>Jewellery & Accessories</ul>
+        <ul>Bags & Footwear</ul>
+
+    </div>
+
+    <div class="banner">
+        <img src="Meeshoimages/meesho.jpg" class="banner-img">
+    </div>
+    <div class="heading">
+        <h1>Smart Shopping <br> Trusted by Millions</p>
+            <button id="button">Shop Now</button>
+    </div>
+
+
+    <div class="containerbox">
+        <div class="container">
+            <div class="info-item">
+                <p>📦 7 Days Easy Return</p>
+                <p>💵 Cash on Delivery</p>
+                <p>👜 Lowest prices</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="image">
+            <img src="Meeshoimages/w1.webp" alt="">
+            <p>Ethnic Wear</p>
+        </div>
+        <div class="image2">
+            <img src="Meeshoimages/w2.webp" alt="">
+            <p>Western Dresss</p>
+        </div>
+        <div class="image">
+            <img src="Meeshoimages/w3.webp" alt="">
+            <p>Menswear</p>
+        </div>
+        <div class="image4">
+            <img src="Meeshoimages/w4.webp" alt="">
+            <p>Footwear</p>
+        </div>
+        <div class="image">
+            <img src="Meeshoimages/w5.webp" alt="">
+            <p>Home Docor</p>
+        </div>
+        <div class="image">
+            <img src="Meeshoimages/w6.webp" alt="">
+            <p>Beauty</p>
+        </div>
+        <div class="image">
+            <img src="Meeshoimages/w7.webp" alt="">
+            <p>Accessories</p>
+        </div>
+        <div class="image">
+            <img src="Meeshoimages/w8.webp" alt="">
+            <p>Grocery</p>
+        </div>
+    </div>
+
+    <div class="banner2">
+        <img src="Meeshoimages/meeshoframe.webp" class="banner2-img">
+    </div>
+
+    <div class="button1">
+        <button class="button">Shop Now</button>
+    </div>
+
+    <div class="card1">
+        <img class="gold1" src="Meeshoimages/gold1.webp" alt="">
+        <img class="gold1" src="Meeshoimages/gold2.webp" alt="">
+        <br>
+        <img class="gold1" src="Meeshoimages/gold3.webp" alt="">
+        <img class="gold1" src="Meeshoimages/gold4.webp" alt="">
+
+    </div>
+
+
+    <!-- <div class="table">
+
+        <div class="filters">
+            <input type="search"  placeholder="Sort by:"> 
+            <h3>filters</h3>
+            <div class="filters-box">
+                <p>category</p>
+                <span>show more</span>
+            </div>
+             <div class="filters-box">
+                <p>color</p>
+             </div>
+             <div class="filters-box">
+                <p>fabric</p>
+             </div>
+             <div class="filters-box">
+                <p>size</p>
+             </div>
+             <div class="filters-box">
+                <p>price</p>
+             </div>
+        </div>
+    </div> -->
+
+    <div class="products">
+        <div class="card2">
+            <img src="Meeshoimages/m1.avif" alt="">
+            <h4>Sweatshirts</h4>
+            <p class="price">Price 217 <span>228</span></p>
+            <div class="rating-card">
+                <p class="rating">4.8</p>
+                <p class="rating1"> 2443 Reviews</p>
+            </div>
+        </div>
+        <div class="card2">
+            <img src="Meeshoimages/m2.avif" alt="">
+            <h4>Flawsome Style Boys Top</h4>
+            <p class="price">Price 500 <span>600</span></p>
+            <div class="rating-card">
+                <p class="rating">5.8</p>
+                <p class="rating1">2453 Reviews</p>
+            </div>
+        </div>
+        <div class="card2">
+            <img src="Meeshoimages/m3.avif" alt="">
+            <h4>Trend Petite Sarees</h4>
+            <p class="price">Price 999 <span>1100</span></p>
+            <div class="rating-card">
+                <p class="rating">3.3</p>
+                <p class="rating1">8765 Reviews</p>
+            </div>
+        </div>
+        <div class="card2">
+            <img src="Meeshoimages/m4.avif" alt="">
+            <h4>Fabricable Mens's Shirts</h4>
+            <p class="price">Price 499 <span>599</span></p>
+            <div class="rating-card">
+                <p class="rating">5.5</p>
+                <p class="rating1">3456 Reviews</p>
+            </div>
+        </div>
+        <div class="card2">
+            <img src="Meeshoimages/m5.avif" alt="">
+            <h4>Cotton Blend Men Cottom </h4>
+            <p class="price">Price 236 <span>298</span></p>
+            <div class="rating-card">
+                <p class="rating">4.9</p>
+                <p class="rating1">1502 Reviews</p>
+            </div>
+        </div>
+        <div class="card2">
+            <img src="Meeshoimages/m6.avif" alt="">
+            <h4>Kashvi Refined Women Kurti</h4>
+            <p class="price">Price 517 <span>828</span></p>
+            <div class="rating-card">
+                <p class="rating">3.8 </p>
+                <p class="rating1" >1202 Reviews</p>
+            </div>
+        </div>
+        <div class="card2">
+            <img src="Meeshoimages/m7.avif" alt="">
+            <h4>Chitrarekha attractive kurtis </h4>
+            <p class="price">Price 417 <span>528</span></p>
+            <div class="rating-card">
+                <p class="rating">1.8 </p>
+                <p class="rating1" >502 Reviews</p>
+            </div>
+
+        </div>
+        <div class="card2">
+            <img src="Meeshoimages/m8.avif" alt="">
+            <h4>Bluetooth Headphone</h4>
+            <p class="price">Price 1599 <span>2228</span></p>
+            <div class="rating-card">
+                <p class="rating">4.8</p>
+                <p class="rating1" > 2337 Reviews</p>
+            </div>
+        </div>
+    </div>
+
+    <i class="meeshoicon.png"></i>
+
+</body>
+
+</html>
